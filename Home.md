@@ -1,4 +1,3 @@
-# ATTSS : Automatic Table Tennis Scoring System
 ## Abstract
 Recently people&#39;s interests in health care are increasing, and many wearable device manufacturers have released various
 kind of fitness trackers for exercises and activities. However, most of them are focused on personal activities not on
